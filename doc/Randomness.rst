@@ -2,7 +2,7 @@ Randomness
 -----------------
 
 HACL* is equipped with a randomness function implemented with
-platform dependant code for Unix and Windows.
+platform dependent code for Unix and Windows.
 
 .. literalinclude:: ../dist/portable-gcc-compatible/Lib_RandomBuffer_System.h
     :language: c
